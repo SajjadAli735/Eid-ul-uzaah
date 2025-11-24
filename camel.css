@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9f9f9;
+}
+
+header {
+    background-color: #f85a89;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+nav {
+    background-color: #cf2eba;
+    display: flex;
+    justify-content: center;
+    padding: 0.75rem 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1.5rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.camel-section {
+    padding: 2rem;
+    text-align: center;
+}
+
+.camel-section h2 {
+    color: #222;
+    margin-bottom: 1rem;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.camel-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    transition: transform 0.3s;
+    text-align: left;
+}
+
+.camel-card:hover {
+    transform: scale(1.03);
+}
+
+.camel-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+
+.camel-card h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.camel-card p {
+    margin: 0.5rem 0;
+    color: #555;
+}
+
+.price {
+    font-weight: bold;
+    color: green;
+    margin-top: 0.5rem;
+}
+
+.tag {
+    background-color: #ffd700;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    color: #333;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+footer {
+    background-color: #2e2e2e;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
